@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Privacy Policy for PULSE EXIT: DIRECTION PUZZLE">
+
+    <meta name="robots"
+          content="index, follow">
+
+    <title>Privacy Policy | PULSE EXIT: DIRECTION PUZZLE</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f6f7fb;
+            color: #1f2937;
+            line-height: 1.7;
+        }
+
+        .wrapper {
+            width: 92%;
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+
+        .header {
+            background: #111827;
+            color: #ffffff;
+            padding: 42px;
+            border-radius: 18px;
+            margin-bottom: 24px;
+        }
+
+        .header h1 {
+            margin: 0 0 12px;
+            font-size: 34px;
+            line-height: 1.25;
+        }
+
+        .header .game-name {
+            font-size: 19px;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .header .date {
+            color: #d1d5db;
+            font-size: 14px;
+        }
+
+        .summary {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 14px;
+            margin-bottom: 24px;
+        }
+
+        .summary-card {
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 14px;
+            padding: 20px;
+        }
+
+        .summary-card strong {
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .summary-card span {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .content {
+            background: #ffffff;
+            padding: 38px;
+            border: 1px solid #e5e7eb;
+            border-radius: 18px;
+        }
+
+        section {
+            margin-bottom: 36px;
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            color: #111827;
+            margin: 0 0 12px;
+            font-size: 22px;
+        }
+
+        p {
+            margin: 0 0 14px;
+            color: #475569;
+        }
+
+        ul {
+            color: #475569;
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: #2563eb;
+            text-decoration: none;
+            word-break: break-word;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .notice {
+            background: #f8fafc;
+            border-left: 4px solid #64748b;
+            padding: 18px;
+            border-radius: 8px;
+            margin: 18px 0;
+            color: #475569;
+        }
+
+        .contact {
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 28px 10px 5px;
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .wrapper {
+                width: 94%;
+                padding: 18px 0;
+            }
+
+            .header {
+                padding: 28px 22px;
+                border-radius: 14px;
+            }
+
+            .header h1 {
+                font-size: 28px;
+            }
+
+            .content {
+                padding: 25px 20px;
+                border-radius: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <header class="header">
+        <h1>Privacy Policy</h1>
+
+        <div class="game-name">
+            PULSE EXIT: DIRECTION PUZZLE
+        </div>
+
+        <div class="date">
+            Effective Date: August 9, 2026<br>
+            Last Updated: August 9, 2026
+        </div>
+    </header>
+
+
+    <div class="summary">
+
+        <div class="summary-card">
+            <strong>No Account Required</strong>
+            <span>
+                You can play without registration or login.
+            </span>
+        </div>
+
+        <div class="summary-card">
+            <strong>No Developer Backend</strong>
+            <span>
+                We do not operate a user account or gameplay cloud database.
+            </span>
+        </div>
+
+        <div class="summary-card">
+            <strong>Local Progress</strong>
+            <span>
+                Game progress and settings may be stored on your device.
+            </span>
+        </div>
+
+        <div class="summary-card">
+            <strong>AdMob Advertising</strong>
+            <span>
+                The Game uses Google AdMob to display advertisements.
+            </span>
+        </div>
+
+    </div>
+
+
+    <main class="content">
+
+        <section>
+            <h2>1. Introduction</h2>
+
+            <p>
+                This Privacy Policy explains how information is collected,
+                used, processed, stored, and shared when you install,
+                access, or play PULSE EXIT: DIRECTION PUZZLE
+                ("the Game").
+            </p>
+
+            <p>
+                PULSE EXIT: DIRECTION PUZZLE is developed and published
+                by Sajid Ali.
+            </p>
+
+            <p>
+                We respect your privacy and have designed the Game so that
+                you do not need to create an account or provide personal
+                information in order to play.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>2. Information We Directly Collect</h2>
+
+            <p>
+                We do not require you to register, create an account,
+                log in, or submit personal information to play the Game.
+            </p>
+
+            <p>
+                We do not directly ask you to provide information such as:
+            </p>
+
+            <ul>
+                <li>Your name</li>
+                <li>Home address</li>
+                <li>Telephone number</li>
+                <li>Date of birth</li>
+                <li>Contacts</li>
+                <li>Photos or videos</li>
+                <li>Precise location</li>
+                <li>Payment card information</li>
+                <li>Username</li>
+                <li>Password</li>
+            </ul>
+
+            <p>
+                If you voluntarily contact us by email, we may receive your
+                email address and any information that you choose to include
+                in your message.
+            </p>
+
+            <p>
+                Information voluntarily provided through email is used only
+                for purposes such as responding to your question, feedback,
+                support request, privacy request, or other communication.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>3. Local Game Data</h2>
+
+            <p>
+                PULSE EXIT: DIRECTION PUZZLE may store gameplay information
+                locally on your Android device.
+            </p>
+
+            <p>
+                This local information may include:
+            </p>
+
+            <ul>
+                <li>Game progress</li>
+                <li>Completed levels</li>
+                <li>Current level</li>
+                <li>Scores</li>
+                <li>Unlocked gameplay content</li>
+                <li>Game settings</li>
+                <li>Sound preferences</li>
+                <li>Music preferences</li>
+                <li>Vibration preferences</li>
+                <li>Tutorial completion status</li>
+                <li>Other preferences necessary for gameplay</li>
+            </ul>
+
+            <p>
+                This information is intended to remain locally on your
+                device and is not uploaded by us to our own remote user
+                account or gameplay database.
+            </p>
+
+            <p>
+                Local Game data may be removed if you clear the Game's
+                application storage, reset your progress where such an
+                option exists, or uninstall the Game.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>4. Advertising</h2>
+
+            <p>
+                PULSE EXIT: DIRECTION PUZZLE is supported by advertising.
+            </p>
+
+            <p>
+                We use Google AdMob, a mobile advertising service provided
+                by Google, to display advertisements inside the Game.
+            </p>
+
+            <p>
+                When advertisements are requested, displayed, measured,
+                or interacted with, Google Mobile Ads technologies may
+                automatically collect, process, or receive certain
+                information.
+            </p>
+
+            <p>
+                Depending on your device, operating system, Google Mobile
+                Ads SDK version, region, privacy choices, advertising
+                settings, consent status, and applicable law, this
+                information may include:
+            </p>
+
+            <ul>
+                <li>IP address</li>
+                <li>Approximate location derived from IP address</li>
+                <li>Advertising identifiers</li>
+                <li>Android Advertising ID where available</li>
+                <li>App Set ID where applicable</li>
+                <li>Device identifiers where permitted</li>
+                <li>Device information</li>
+                <li>Operating system information</li>
+                <li>Application name and version</li>
+                <li>SDK information</li>
+                <li>App launches</li>
+                <li>Taps and other app interactions</li>
+                <li>Advertisement impressions</li>
+                <li>Advertisement clicks or interactions</li>
+                <li>Video advertisement views</li>
+                <li>Diagnostic information</li>
+                <li>Performance information</li>
+                <li>Crash-related information</li>
+                <li>Application launch timing</li>
+                <li>Information used to prevent advertising fraud</li>
+                <li>Information used to detect invalid traffic or abuse</li>
+            </ul>
+
+            <p>
+                Google may process this information for purposes including
+                advertising, advertisement delivery, advertisement
+                measurement, analytics, security, fraud prevention,
+                abuse detection, and improving Google advertising services.
+            </p>
+
+            <div class="notice">
+                We do not operate Google's advertising infrastructure.
+                Information processed by Google is subject to Google's
+                own terms, privacy policies, advertising policies,
+                consent requirements, and applicable laws.
+            </div>
+        </section>
+
+
+        <section>
+            <h2>5. Personalized and Non-Personalized Ads</h2>
+
+            <p>
+                Depending on your location, age-related treatment,
+                privacy settings, consent choices, device configuration,
+                and applicable law, advertisements may be personalized,
+                non-personalized, contextual, or otherwise limited.
+            </p>
+
+            <p>
+                Personalized advertising may use information about a user,
+                device, interests, or previous activity to select
+                advertisements that Google considers more relevant.
+            </p>
+
+            <p>
+                Non-personalized advertisements are generally selected using
+                contextual information rather than a user's advertising
+                profile.
+            </p>
+
+            <p>
+                Even when advertisements are non-personalized, Google may
+                still process certain information needed for advertisement
+                delivery, frequency management, measurement, security,
+                fraud prevention, aggregated reporting, and similar
+                functionality.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>6. Consent and Privacy Messages</h2>
+
+            <p>
+                Where required, PULSE EXIT: DIRECTION PUZZLE may display
+                privacy or consent messages before certain advertising
+                technologies are used.
+            </p>
+
+            <p>
+                The Game may use Google's User Messaging Platform (UMP)
+                and/or Google AdMob Privacy &amp; Messaging functionality
+                to obtain and manage advertising-related privacy choices.
+            </p>
+
+            <p>
+                Depending on your country or region, you may be able to:
+            </p>
+
+            <ul>
+                <li>Consent to certain advertising uses</li>
+                <li>Decline certain advertising uses</li>
+                <li>Manage your privacy preferences</li>
+                <li>Review certain advertising choices</li>
+                <li>Change previously selected privacy choices</li>
+            </ul>
+
+            <p>
+                The options available to you may differ depending on
+                applicable privacy law and Google's requirements.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>7. How Information May Be Used</h2>
+
+            <p>
+                Information handled through the Game or integrated
+                third-party advertising services may be used for purposes
+                such as:
+            </p>
+
+            <ul>
+                <li>Operating the Game</li>
+                <li>Saving local gameplay progress</li>
+                <li>Remembering Game preferences</li>
+                <li>Displaying advertisements</li>
+                <li>Selecting advertisements</li>
+                <li>Measuring advertising performance</li>
+                <li>Measuring advertisement impressions</li>
+                <li>Measuring advertisement interactions</li>
+                <li>Analytics</li>
+                <li>Diagnosing technical problems</li>
+                <li>Improving application and SDK reliability</li>
+                <li>Detecting fraudulent activity</li>
+                <li>Detecting invalid advertising traffic</li>
+                <li>Preventing abuse</li>
+                <li>Maintaining security</li>
+                <li>Complying with applicable legal requirements</li>
+            </ul>
+        </section>
+
+
+        <section>
+            <h2>8. Information Sharing</h2>
+
+            <p>
+                We do not operate our own advertising network.
+            </p>
+
+            <p>
+                Because the Game uses Google AdMob, information related to
+                advertising may be collected, processed, transmitted, or
+                shared with Google and, where applicable, advertising
+                partners involved in delivering or measuring advertisements.
+            </p>
+
+            <p>
+                Third-party providers process information according to
+                their own terms, privacy policies, contractual obligations,
+                consent requirements, and applicable laws.
+            </p>
+
+            <p>
+                We do not directly sell personal information such as your
+                name, email address, telephone number, or home address.
+            </p>
+
+            <p>
+                Certain advertising-related processing may be legally
+                classified differently depending on the jurisdiction in
+                which a user lives. Where required, appropriate privacy
+                choices or consent mechanisms may be provided.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>9. Advertising Identifiers</h2>
+
+            <p>
+                Google AdMob and related advertising technologies may use
+                identifiers such as the Android Advertising ID, App Set ID,
+                publisher identifiers, or other identifiers permitted by
+                Android and Google Play.
+            </p>
+
+            <p>
+                Availability and use of these identifiers may depend on:
+            </p>
+
+            <ul>
+                <li>Your Android version</li>
+                <li>Your device settings</li>
+                <li>Your advertising settings</li>
+                <li>Your privacy choices</li>
+                <li>Your consent status</li>
+                <li>Google Mobile Ads SDK configuration</li>
+                <li>Applicable privacy laws</li>
+            </ul>
+
+            <p>
+                Android and Google may provide controls that allow users to
+                manage advertising identifiers and advertising preferences.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>10. Internet Access</h2>
+
+            <p>
+                The Game may use internet access in order to communicate
+                with Google AdMob and retrieve advertisements.
+            </p>
+
+            <p>
+                Internet connectivity may also be required for certain
+                advertising, consent, privacy, security, or Google service
+                functionality.
+            </p>
+
+            <p>
+                Gameplay features that do not depend on online services may
+                continue to work offline where technically supported.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>11. Third-Party Services</h2>
+
+            <p>
+                PULSE EXIT: DIRECTION PUZZLE currently uses Google AdMob
+                and related Google advertising technologies.
+            </p>
+
+            <p>
+                These services operate under their own privacy policies and
+                terms.
+            </p>
+
+            <p>
+                You can review Google's official privacy information here:
+            </p>
+
+            <ul>
+                <li>
+                    <a href="https://policies.google.com/privacy"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Google Privacy Policy
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://policies.google.com/technologies/partner-sites"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        How Google uses information from apps and sites
+                        that use Google services
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://myadcenter.google.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Google My Ad Center
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://support.google.com/admob/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Google AdMob Help
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+
+        <section>
+            <h2>12. Data Security</h2>
+
+            <p>
+                We aim to minimize the amount of personal information
+                directly handled by the Game.
+            </p>
+
+            <p>
+                PULSE EXIT: DIRECTION PUZZLE does not require a user account
+                and we do not operate our own remote user-profile or
+                gameplay cloud database.
+            </p>
+
+            <p>
+                Information transmitted through Google Mobile Ads
+                technologies is handled using Google's applicable security
+                practices.
+            </p>
+
+            <p>
+                However, no electronic system, device, internet connection,
+                application, SDK, or method of data transmission can be
+                guaranteed to be completely secure.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>13. Data Retention</h2>
+
+            <p>
+                Game progress and preferences stored locally on your device
+                generally remain there until they are cleared, reset, or
+                removed.
+            </p>
+
+            <p>
+                We do not maintain our own remote database containing your
+                PULSE EXIT gameplay history or user account.
+            </p>
+
+            <p>
+                If you contact us by email, we may retain your message for
+                as long as reasonably necessary to respond to your inquiry,
+                resolve a support issue, protect legitimate interests,
+                or comply with legal requirements.
+            </p>
+
+            <p>
+                Information processed independently by Google AdMob is
+                retained according to Google's own retention practices,
+                settings, policies, and legal obligations.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>14. Data Deletion</h2>
+
+            <p>
+                PULSE EXIT: DIRECTION PUZZLE does not require a user account,
+                therefore there is normally no online PULSE EXIT account
+                that needs to be deleted.
+            </p>
+
+            <p>
+                Local gameplay data can generally be removed by:
+            </p>
+
+            <ul>
+                <li>
+                    Clearing PULSE EXIT: DIRECTION PUZZLE app storage
+                    through Android settings
+                </li>
+
+                <li>
+                    Using a reset progress option if one is available
+                    inside the Game
+                </li>
+
+                <li>
+                    Uninstalling the Game from your device
+                </li>
+            </ul>
+
+            <p>
+                Information controlled independently by Google may be
+                managed through Google's account, privacy, advertising,
+                or device controls where applicable.
+            </p>
+
+            <p>
+                If you previously contacted us by email and want us to
+                delete personal information contained in that direct
+                communication, you may contact us using the email address
+                provided below.
+            </p>
+
+            <p>
+                We will review legitimate requests subject to applicable
+                legal obligations and permitted retention requirements.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>15. Children's Privacy</h2>
+
+            <p>
+                PULSE EXIT: DIRECTION PUZZLE does not require users to
+                provide a name, telephone number, email address, home
+                address, account, or password in order to play.
+            </p>
+
+            <p>
+                Advertising shown to children or younger users, where
+                applicable, is subject to the selected Google Play target
+                audience, applicable laws, Google Play Families policies,
+                Google AdMob requirements, and relevant age-related
+                advertising settings.
+            </p>
+
+            <p>
+                Where required, advertising personalization may be
+                restricted and age-appropriate, child-directed, or other
+                limited advertising treatment may be applied.
+            </p>
+
+            <p>
+                If you are a parent or legal guardian and believe that a
+                child has directly provided personal information to us,
+                please contact us.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>16. European Privacy Rights</h2>
+
+            <p>
+                Users in the European Economic Area, United Kingdom,
+                Switzerland, and other jurisdictions with consent
+                requirements may receive additional advertising-related
+                privacy choices.
+            </p>
+
+            <p>
+                Where required, consent may be requested before certain
+                advertising technologies or storage methods are used.
+            </p>
+
+            <p>
+                The Game may provide a privacy options interface through
+                Google User Messaging Platform or Google AdMob Privacy
+                &amp; Messaging functionality.
+            </p>
+
+            <p>
+                Available privacy rights may include rights relating to
+                access, correction, deletion, restriction, objection,
+                consent withdrawal, or other rights provided under
+                applicable law.
+            </p>
+
+            <p>
+                Advertising information controlled by Google may need to
+                be managed using Google's own privacy tools and procedures.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>17. United States Privacy Rights</h2>
+
+            <p>
+                Depending on your state of residence, applicable United
+                States privacy laws may provide certain rights regarding
+                personal information.
+            </p>
+
+            <p>
+                These rights may include the ability to request information
+                about personal data, request deletion or correction,
+                or exercise other privacy choices where applicable.
+            </p>
+
+            <p>
+                Because we do not maintain user accounts or our own
+                advertising database for the Game, advertising-related
+                information associated with Google AdMob is generally
+                handled through Google.
+            </p>
+
+            <p>
+                You may use Google's available privacy and advertising
+                controls for information controlled by Google.
+            </p>
+
+            <p>
+                You may contact us regarding personal information you
+                provided directly to us.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>18. International Data Processing</h2>
+
+            <p>
+                PULSE EXIT: DIRECTION PUZZLE may be available in multiple
+                countries and regions.
+            </p>
+
+            <p>
+                Google operates services globally. Information processed
+                through Google AdMob may therefore be processed in countries
+                other than the country in which you live.
+            </p>
+
+            <p>
+                Such processing is subject to Google's privacy practices,
+                contractual safeguards, applicable data protection laws,
+                and other legal mechanisms used by Google.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>19. External Links and Advertisements</h2>
+
+            <p>
+                Advertisements displayed through Google AdMob may contain
+                links that take you to third-party websites, applications,
+                app stores, products, or services.
+            </p>
+
+            <p>
+                We are not responsible for the content, security, privacy
+                practices, or data-handling practices of third-party
+                websites, advertisers, applications, or services.
+            </p>
+
+            <p>
+                We encourage users to review the privacy policies of
+                third-party services before providing them with personal
+                information.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>20. No User Accounts</h2>
+
+            <p>
+                PULSE EXIT: DIRECTION PUZZLE does not currently provide
+                registration, usernames, passwords, user profiles, or
+                cloud-based user accounts.
+            </p>
+
+            <p>
+                Because no account is required, we do not collect account
+                login credentials for normal gameplay.
+            </p>
+
+            <p>
+                If account functionality is introduced in a future version
+                of the Game, this Privacy Policy will be updated where
+                necessary.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>21. Payments and Purchases</h2>
+
+            <p>
+                PULSE EXIT: DIRECTION PUZZLE does not currently require you
+                to directly provide payment card or banking information
+                to us for normal gameplay.
+            </p>
+
+            <p>
+                If payment functionality, subscriptions, or in-app purchases
+                are introduced in the future, this Privacy Policy will be
+                updated where necessary to describe the relevant
+                data-processing practices.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>22. App Permissions</h2>
+
+            <p>
+                The Game is designed to request only permissions necessary
+                for gameplay and integrated functionality.
+            </p>
+
+            <p>
+                Internet-related permissions may be required to load
+                advertisements and communicate with Google AdMob.
+            </p>
+
+            <p>
+                Advertising-related Android permissions or identifiers may
+                also be included or used by the Google Mobile Ads SDK when
+                permitted by Android, Google Play policies, user settings,
+                consent status, and applicable law.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>23. Changes to the Game</h2>
+
+            <p>
+                Features, SDKs, advertising technologies, and functionality
+                used by PULSE EXIT: DIRECTION PUZZLE may change over time.
+            </p>
+
+            <p>
+                If we introduce functionality that materially changes how
+                information is collected, processed, stored, or shared,
+                we will update this Privacy Policy and applicable Google
+                Play disclosures.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>24. Changes to This Privacy Policy</h2>
+
+            <p>
+                We may update this Privacy Policy from time to time to
+                reflect changes to the Game, third-party services,
+                advertising technologies, legal requirements, Google Play
+                policies, or our privacy practices.
+            </p>
+
+            <p>
+                When the Privacy Policy changes, the "Last Updated" date
+                displayed at the top of this page will be updated.
+            </p>
+
+            <p>
+                We encourage users to review this page periodically.
+            </p>
+        </section>
+
+
+        <section>
+            <h2>25. Contact Us</h2>
+
+            <p>
+                If you have any questions, concerns, privacy requests,
+                or inquiries regarding this Privacy Policy or
+                PULSE EXIT: DIRECTION PUZZLE, you can contact:
+            </p>
+
+            <div class="contact">
+
+                <strong>Developer:</strong>
+                Sajid Ali
+
+                <br><br>
+
+                <strong>Game:</strong>
+                PULSE EXIT: DIRECTION PUZZLE
+
+                <br><br>
+
+                <strong>Email:</strong>
+                <a href="mailto:artalisajid@gmail.com">
+                    artalisajid@gmail.com
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer>
+        © 2026 Sajid Ali. All rights reserved.
+        <br>
+        PULSE EXIT: DIRECTION PUZZLE
+    </footer>
+
+</div>
+
+</body>
+</html>
